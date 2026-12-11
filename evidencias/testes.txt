@@ -1,0 +1,9 @@
+test_cenarios (test_laboratorio.TestLaboratorio.test_cenarios) ... ok
+test_limiar (test_laboratorio.TestLaboratorio.test_limiar) ... ok
+test_sucesso_nao_conta_como_falha (test_laboratorio.TestLaboratorio.test_sucesso_nao_conta_como_falha) ... ok
+test_vazio (test_laboratorio.TestLaboratorio.test_vazio) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

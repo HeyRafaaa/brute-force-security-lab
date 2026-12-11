@@ -1,0 +1,24 @@
+{
+  "eventos": 13,
+  "falhas": 12,
+  "repeticao": [
+    {
+      "servico": "DVWA",
+      "usuario": "conta_demo",
+      "falhas": 4
+    },
+    {
+      "servico": "FTP",
+      "usuario": "conta_demo",
+      "falhas": 4
+    }
+  ],
+  "dispersao": [
+    {
+      "servico": "SMB",
+      "origem": "origem_demo",
+      "contas": 4
+    }
+  ],
+  "sucessos_sinteticos": 1
+}
